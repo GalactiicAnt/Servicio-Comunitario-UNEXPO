@@ -326,3 +326,21 @@ export default function App() {
 
     const { data: listener } = supabase.auth.onAuthStateChange((_event, nuevaSesion) => {
       setSession(nuevaSesion);
+    });
+    return () => listener.subscription.unsubscribe();
+  }, []);
+
+  if (session === undefined) return null;
+
+  return (
+    <HashRouter>
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/registro" element={<RegistroPage session={session} />} />
+        <Route path="/aprender" element={<AprenderPage session={session} />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </HashRouter>
+  );
+}
+
