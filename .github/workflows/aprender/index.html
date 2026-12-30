@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aprender | Ruta Sistemas</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../">Ruta Sistemas</a>
+    <div class="stats">
+      <span id="user-name">Cargando...</span>
+      <span class="badge" id="user-xp">0 XP</span>
+      <span class="badge" id="user-streak">Racha: 0 días</span>
+      <button id="logout-btn" class="btn btn-secondary" type="button">Salir</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Tu ruta de práctica</h1>
+    <p id="status-msg" class="msg"></p>
+    <section id="lecciones-grid" class="grid"></section>
+  </main>
+
+  <script type="module" src="../js/aprender.js"></script>
+</body>
+</html>
